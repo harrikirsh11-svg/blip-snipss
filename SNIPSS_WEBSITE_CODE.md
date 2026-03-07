@@ -127,7 +127,7 @@ export default function Navigation() {
                 <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-[#0A0EEF] to-[#3D3FFF] group-hover:w-full transition-all duration-300"></span>
               </Link>
             ))}
-            <a href="https://snipssdetailing.simplybook.it/" target="_blank" rel="noopener noreferrer">
+            <a href="https://calendly.com/snipss2011" target="_blank" rel="noopener noreferrer">
               <Button className="gradient-blue glow-blue">Book Now</Button>
             </a>
           </div>
@@ -154,7 +154,7 @@ export default function Navigation() {
                 {item.label}
               </Link>
             ))}
-            <a href="https://snipssdetailing.simplybook.it/" target="_blank" rel="noopener noreferrer">
+            <a href="https://calendly.com/snipss2011" target="_blank" rel="noopener noreferrer">
               <Button className="w-full gradient-blue glow-blue mt-2">Book Now</Button>
             </a>
           </div>
@@ -241,7 +241,7 @@ export default function Home() {
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center pt-8 pb-12">
-              <a href="https://snipssdetailing.simplybook.it/" target="_blank" rel="noopener noreferrer" className="inline-block">
+              <a href="https://calendly.com/snipss2011" target="_blank" rel="noopener noreferrer" className="inline-block">
                 <Button size="lg" className="gradient-blue glow-blue-lg">
                   Book Now
                 </Button>
@@ -331,13 +331,8 @@ export default function Home() {
               Book your detailing appointment today and experience the Snipss Detailing difference
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <a href="https://snipssdetailing.simplybook.it/" target="_blank" rel="noopener noreferrer" className="inline-block">
+              <a href="https://calendly.com/snipss2011" target="_blank" rel="noopener noreferrer" className="inline-block">
                 <Button size="lg" className="gradient-blue glow-blue-lg">
-                  Book on SimplyBook
-                </Button>
-              </a>
-              <a href="https://calendly.com/" target="_blank" rel="noopener noreferrer" className="inline-block">
-                <Button size="lg" variant="outline" className="border-white/20 hover:bg-white/10">
                   Book on Calendly
                 </Button>
               </a>
@@ -350,6 +345,31 @@ export default function Home() {
     </div>
   );
 }
+```
+
+
+### 4. About.tsx - Border Only Around Interactive Robot UI
+```typescript
+import { Card } from '@/components/ui/card';
+import { SplineScene } from '@/components/ui/spline-scene';
+
+// ...inside About page header section
+<div className="flex h-full">
+  {/* Left content (no blue border) */}
+  <div className="flex-1 p-8 relative z-10 flex flex-col justify-center">
+    {/* heading + copy */}
+  </div>
+
+  {/* Right content - 3D Robot (border wraps only robot UI area) */}
+  <div className="flex-1 p-4">
+    <Card className="w-full h-full bg-black/[0.96] border-2 border-[#0A0EEF] glow-blue overflow-hidden">
+      <SplineScene
+        scene="https://prod.spline.design/kZDDjO5HuC9GJUM2/scene.splinecode"
+        className="w-full h-full"
+      />
+    </Card>
+  </div>
+</div>
 ```
 
 ### 4. Sparkles Component (NEW UI)
@@ -678,7 +698,7 @@ export default function Footer() {
 ✅ Sticky navigation with mobile menu
 ✅ Service cards with pricing
 ✅ Contact form
-✅ Booking integrations (SimplyBook, Calendly)
+✅ Booking integration (Calendly only)
 ✅ Professional footer with contact info
 ✅ SEO optimized
 ✅ Fast loading with optimized assets
@@ -710,9 +730,8 @@ export default function Footer() {
 
 ---
 
-## Booking Links
-- SimplyBook: https://snipssdetailing.simplybook.it/
-- Calendly: https://calendly.com/
+## Booking Link
+- Calendly: https://calendly.com/snipss2011
 
 ---
 
